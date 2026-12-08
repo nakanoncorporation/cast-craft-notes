@@ -25,4 +25,5 @@ verified in production.
 
 ## Agent operations
 
-- [Long-term memory health checks for AI agents](notes/06-memory-health.md) — The complete method for keeping an agent's persistent memory accurate: the two-layer model, the diagnose-plan-approve-implement check procedure, writing and conflict-resolution rules, cadence, and operational findings from production use, with applicability conditions per finding.
+- [Long-term memory health checks for AI agents](notes/06-memory-health.md)
+- [Build on a successful artifact: the chassis method](notes/07-successful-artifact-chassis.md) — Repeatable generation from a proven artifact: pick the closest previous success as the chassis, freeze it, swap exactly one block, verify against the original, and promote the new success. Includes the rules that keep a chassis honest: read blocks from the canonical source, disable instead of deleting, rotate the anchors, and re-validate when the base changes. — The complete method for keeping an agent's persistent memory accurate: the two-layer model, the diagnose-plan-approve-implement check procedure, writing and conflict-resolution rules, cadence, and operational findings from production use, with applicability conditions per finding.
