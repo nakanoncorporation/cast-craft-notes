@@ -1,0 +1,13 @@
+# ComfyUI Prompt Craft Notes (empirical)
+
+Empirical, production-tested notes on tag-based image generation with
+Illustrious-family checkpoints in ComfyUI. Each page documents one finding,
+the failure it addresses, and the method that worked.
+
+## Notes
+
+- [Weighted-token dose effect](pages/01-dose-dependence.md): stacked weighted synonyms shift the whole image style; budget the total dose.
+- [Changing expressions against a fixed character block](pages/02-expression-swap.md): replace the face segment; disable fixed tags at :0.0 instead of deleting.
+- [Suppressing off-frame items in close-ups](pages/03-offscene-zeroing.md): wrap off-frame outfit items at :0.0 and add panel-suppression negatives.
+- [Color inside the weighted tag](pages/04-color-in-tag.md): prose color loses to model priors; put the color in the weighted token.
+- [Shape control with one canonical tag](pages/05-canonical-shape-tag.md): synonym stacks read as emphasis; use one canonical tag plus separate-axis tags.
